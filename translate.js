@@ -18,16 +18,14 @@ axios.post(
         axios.post(
             'https://papago.naver.com/apis/n2mt/translate',
             {
-                locale: 'ko',
-                dict: true,
-                dictDisplay: 30,
-                honorific: true, // up-to-target
-                instant: false,
-                paging: false,
                 source: result.data.langCode,
                 target: 'ko',
                 text,
-                usageAgreed: false
+                dict: true,
+                useGlossary: false,
+                honorific: false,
+                dictDisplay: 30,
+                usageAgreed: true
             },
             {
                 headers: {
